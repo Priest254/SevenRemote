@@ -3,7 +3,7 @@ import os.path
 import geopandas  as gpd
 
 # Enter your Google Maps API Key
-api_key = 'AIzaSyBqPvOpTKpgxfs3HqhzV4ScfhmD1Av0ejU'
+api_key = ''
 
 #Read Shapefile
 shp_dir = "C:/Users/Quspy_T/Documents/Seven Remote/Data/Data Shapefiles/Urban.shp"
